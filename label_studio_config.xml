@@ -1,0 +1,9 @@
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true"/>
+  <RectangleLabels name="label" toName="image">
+    <Label value="bottle" background="#1f77b4"/>
+    <Label value="can" background="#ff7f0e"/>
+    <Label value="box" background="#2ca02c"/>
+    <Label value="jar" background="#d62728"/>
+  </RectangleLabels>
+</View>

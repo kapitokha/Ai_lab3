@@ -1,0 +1,13 @@
+# Dataset configuration for Ultralytics YOLOv8
+# Keep this file in the project root.
+path: ./dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 4
+names:
+  0: bottle
+  1: box
+  2: jar
+  3: tube
